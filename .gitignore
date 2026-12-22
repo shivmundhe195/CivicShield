@@ -46,3 +46,18 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+# Local configuration
+.vscode/
+android/local.properties
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+
+# IDE and temporary files
+*.iml
+*.tmp
+*.bak
