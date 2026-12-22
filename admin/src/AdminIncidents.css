@@ -1,0 +1,56 @@
+﻿.admin-incidents { color: var(--text); }
+.incident-page-heading { display: flex; justify-content: space-between; align-items: center; gap: 15px; margin-bottom: 23px; }
+.incident-page-heading h1 { margin: 8px 0 5px; color: var(--heading); font-size: 26px; letter-spacing: -.8px; }
+.incident-page-heading p { color: var(--muted); font-size: 12px; }
+.incident-live-label { display: flex; align-items: center; gap: 8px; padding: 8px 11px; border: 1px solid var(--border); border-radius: 20px; color: var(--muted); font-size: 10px; }
+.incident-live-label span { width: 7px; height: 7px; border-radius: 50%; background: #16a36a; }
+.incident-stat-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 13px; margin-bottom: 19px; }
+.incident-stat { padding: 16px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
+.incident-stat > span,.incident-stat small { display: block; color: var(--muted); font-size: 10px; }
+.incident-stat strong { display: block; color: var(--heading); font-size: 26px; margin: 8px 0 3px; }
+.incident-stat small { font-size: 9px; }
+.incident-list-panel { min-width: 0; padding: 19px; border: 1px solid var(--border); border-radius: 11px; background: var(--surface); }
+.incident-list-heading { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 17px; }
+.incident-list-heading h2 { margin: 0 0 5px; color: var(--heading); font-size: 15px; }
+.incident-list-heading p { color: var(--muted); font-size: 10px; }
+.incident-record-count { color: var(--muted); font-size: 10px; }
+.incident-filters { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 15px; }
+.incident-search { height: 36px; min-width: 210px; flex: 1; display: flex; align-items: center; gap: 8px; padding: 0 10px; border: 1px solid var(--border); border-radius: 7px; color: var(--muted); }
+.incident-search input { width: 100%; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--text); font-size: 10px; }
+.incident-filters select,.incident-assignment-box select { min-width: 135px; height: 36px; padding: 0 10px; border: 1px solid var(--border); border-radius: 7px; background: var(--surface); color: var(--text); font-size: 10px; }
+.incident-table-scroll { overflow-x: auto; }
+.admin-incident-table { width: 100%; border-collapse: collapse; text-align: left; white-space: nowrap; }
+.admin-incident-table th { padding: 11px 9px; border-bottom: 1px solid var(--border); color: var(--muted); font-size: 8px; letter-spacing: .7px; }
+.admin-incident-table td { padding: 13px 9px; border-bottom: 1px solid var(--border); color: var(--muted); font-size: 10px; }
+.admin-incident-table td strong { display: block; color: var(--heading); font-size: 10px; }
+.admin-incident-table td small { display: block; margin-top: 4px; color: var(--muted); font-size: 9px; }
+.not-assigned { color: #d97706; font-size: 10px; font-weight: 700; }
+.incident-view-button { padding: 7px 9px; border: 1px solid var(--border); border-radius: 6px; color: var(--primary); background: var(--surface); font-size: 9px; font-weight: 700; cursor: pointer; }
+.incident-view-button:hover { background: var(--soft-purple); }
+.incident-empty { padding: 35px; color: var(--muted); text-align: center; font-size: 11px; }
+.incident-demo-note { padding: 13px 2px; color: var(--muted); font-size: 9px; }
+.incident-modal-backdrop { position: fixed; z-index: 20; inset: 0; display: grid; place-items: center; padding: 20px; background: #100b1dbb; }
+.incident-modal { width: min(100%,580px); max-height: 90vh; overflow-y: auto; padding: 23px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); box-shadow: var(--shadow); }
+.incident-modal-heading { display: flex; justify-content: space-between; gap: 15px; align-items: flex-start; padding-bottom: 17px; border-bottom: 1px solid var(--border); }
+.incident-modal-heading h2 { margin: 7px 0 4px; color: var(--heading); font-size: 20px; }
+.incident-modal-heading small { color: var(--muted); font-size: 10px; }
+.incident-close { width: 30px; height: 30px; border: 1px solid var(--border); border-radius: 8px; color: var(--text); background: var(--surface); font-size: 20px; cursor: pointer; }
+.incident-detail-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 17px; padding: 19px 0; }
+.incident-detail-grid > div > span,.incident-description > span { display: block; margin-bottom: 6px; color: var(--muted); font-size: 9px; }
+.incident-detail-grid strong { color: var(--heading); font-size: 11px; }
+.incident-description { padding: 15px; border-radius: 8px; background: var(--bg); }
+.incident-description p { color: var(--text); font-size: 11px; line-height: 1.7; }
+.incident-assignment-box { margin-top: 18px; padding: 16px; border: 1px solid var(--border); border-radius: 9px; }
+.incident-assignment-box > p { margin: 9px 0 12px; color: var(--muted); font-size: 10px; }
+.incident-assignment-box select { width: 100%; margin: 5px 0 12px; }
+.assign-officer-button { width: 100%; }
+.assigned-confirmation { display: flex; align-items: center; gap: 11px; margin-top: 13px; }
+.assigned-confirmation > span { width: 31px; height: 31px; display: grid; place-items: center; border-radius: 50%; color: #16865a; background: #16a36a18; }
+.assigned-confirmation strong,.assigned-confirmation small { display: block; }
+.assigned-confirmation strong { color: var(--heading); font-size: 11px; }
+.assigned-confirmation small { margin-top: 4px; color: var(--muted); font-size: 9px; }
+.assignment-message { margin-top: 10px; color: var(--primary); font-size: 10px; }
+.incident-modal-footer { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 17px; }
+.incident-modal-footer > span { color: var(--muted); font-size: 9px; }
+@media (max-width: 900px) { .incident-stat-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 600px) { .incident-page-heading { align-items: flex-start; flex-direction: column; } .incident-list-panel { padding: 12px; } .incident-filters { display: grid; grid-template-columns: 1fr 1fr; } .incident-search { min-width: 0; grid-column: 1 / -1; } .incident-filters select { min-width: 0; width: 100%; } .incident-modal { padding: 16px; } .incident-modal-footer { align-items: flex-start; flex-direction: column; } }

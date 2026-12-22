@@ -1,7 +1,8 @@
-import 'package:material_ui/material_ui.dart';
+﻿import 'package:material_ui/material_ui.dart';
 
 import 'register/citizen_register_screen.dart';
 import 'register/police_register_screen.dart';
+import 'login/police_login_screen.dart';
 
 class RoleSelectionScreen extends StatelessWidget {
   const RoleSelectionScreen({super.key});
@@ -72,6 +73,19 @@ class RoleSelectionScreen extends StatelessWidget {
                   );
                 },
               ),
+              const SizedBox(height: 10),
+              TextButton.icon(
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (context) => const PoliceLoginScreen(),
+                    ),
+                  );
+                },
+                icon: const Icon(Icons.login_rounded),
+                label: const Text('Already registered? Police Login'),
+              ),
             ],
           ),
         ),
@@ -137,3 +151,7 @@ class RoleSelectionScreen extends StatelessWidget {
     );
   }
 }
+
+
+
+

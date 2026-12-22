@@ -60,4 +60,5 @@ android/local.properties
 # IDE and temporary files
 *.iml
 *.tmp
-*.bak
+*.bak*.backup_*
+*.before_restore_*

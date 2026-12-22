@@ -1,9 +1,10 @@
-import 'package:material_ui/material_ui.dart';
+﻿import 'package:material_ui/material_ui.dart';
 import 'core/theme/app_theme.dart';
 import 'core/theme/theme_controller.dart';
 import 'screens/splash/splash_screen.dart';
 import 'screens/auth/login/login_screen.dart';
 import 'screens/citizen/dashboard/citizen_dashboard_screen.dart';
+import 'screens/police/dashboard/police_dashboard_screen.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -31,6 +32,8 @@ class CivicShieldApp extends StatelessWidget {
             '/login': (context) => const LoginScreen(),
             '/citizen-dashboard': (context) =>
                 const CitizenDashboardScreen(),
+            '/police-dashboard': (context) =>
+                const PoliceDashboardScreen(),
           },
         );
       },
