@@ -2,6 +2,17 @@
 import './App.css'
 import AdminIncidents from './AdminIncidents.jsx'
 import PoliceVerification from './PoliceVerification.jsx'
+import PoliceStations from './PoliceStations.jsx'
+import CitizenManagement from './CitizenManagement.jsx'
+import AnalyticsDashboard from './Analytics.jsx'
+import AuditLogs from './AuditLogs.jsx'
+import AdminSettings from './AdminSettings.jsx'
+import DispatchMonitoring from './DispatchMonitoring.jsx'
+import EmergencySOS from './EmergencySOS.jsx'
+import EmergencyContacts from './EmergencyContacts.jsx'
+import Notifications from './Notifications.jsx'
+import RoleManagement from './RoleManagement.jsx'
+import SystemConfiguration from './SystemConfiguration.jsx'
 
 const initialIncidents = [
   { id: 'CS-2026-001', title: 'Road Accident', location: 'Main City Road', priority: 'Critical', status: 'Pending', time: '10:30 AM' },
@@ -19,6 +30,13 @@ const navigation = [
   { name: 'Police Stations', icon: '⌂' },
   { name: 'Analytics', icon: '▥' },
   { name: 'Audit Logs', icon: '◷' },
+  { name: 'Admin Settings', icon: '⚙' },
+  { name: 'Dispatch Monitoring', icon: '◎' },
+  { name: 'Emergency SOS', icon: '🚨' },
+  { name: 'Emergency Contacts', icon: '♡' },
+  { name: 'Notifications', icon: '♧' },
+  { name: 'Role & Permissions', icon: '⚿' },
+  { name: 'System Configuration', icon: '⚙' },
 ]
 
 function App() {
@@ -142,7 +160,7 @@ function App() {
             </header>
 
             <div className="page-content">
-              {activePage === 'Police Verification' ? <PoliceVerification /> : activePage === 'Incidents' ? <AdminIncidents /> : activePage === 'Overview' ? (
+              {activePage === 'System Configuration' ? <SystemConfiguration /> : activePage === 'Role & Permissions' ? <RoleManagement /> : activePage === 'Notifications' ? <Notifications /> : activePage === 'Emergency Contacts' ? <EmergencyContacts /> : activePage === 'Emergency SOS' ? <EmergencySOS /> : activePage === 'Dispatch Monitoring' ? <DispatchMonitoring /> : activePage === 'Admin Settings' ? <AdminSettings /> : activePage === 'Audit Logs' ? <AuditLogs /> : activePage === 'Analytics' ? <AnalyticsDashboard /> : activePage === 'Citizens' ? <CitizenManagement /> : activePage === 'Police Verification' ? <PoliceVerification /> : activePage === 'Police Stations' ? <PoliceStations /> : activePage === 'Incidents' ? <AdminIncidents /> : activePage === 'Overview' ? (
                 <>
                   <section className="welcome-row">
                     <div><div className="eyebrow">WEDNESDAY, DECEMBER 23, 2026</div><h1>Good morning, Admin <span>✦</span></h1><p>Here is what's happening across your safety network today.</p></div>
@@ -225,5 +243,21 @@ function StatCard({ label, value, change, icon, tone, note }) {
 }
 
 export default App
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 

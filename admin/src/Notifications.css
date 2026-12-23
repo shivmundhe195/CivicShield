@@ -1,0 +1,60 @@
+﻿.nt-page { display: grid; gap: 20px; }
+.nt-header { display: flex; justify-content: space-between; align-items: center; gap: 15px; }
+.nt-header h1 { color: var(--heading); font-size: 26px; margin: 8px 0 5px; letter-spacing: -.8px; }
+.nt-header p { color: var(--muted); font-size: 12px; }
+.nt-stats { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 14px; }
+.nt-stat { display: grid; gap: 8px; padding: 17px; border: 1px solid var(--border); border-radius: 11px; background: var(--surface); }
+.nt-stat span,.nt-stat small { color: var(--muted); font-size: 10px; }
+.nt-stat strong { color: var(--heading); font-size: 27px; }
+.nt-panel { min-width: 0; padding: 19px; border: 1px solid var(--border); border-radius: 11px; background: var(--surface); }
+.nt-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 17px; }
+.nt-heading h2 { color: var(--heading); font-size: 14px; margin-bottom: 5px; }
+.nt-heading p { color: var(--muted); font-size: 10px; }
+.nt-mark-all { border: 0; background: var(--soft-purple); color: var(--primary); padding: 9px 12px; border-radius: 7px; font-size: 10px; font-weight: 700; cursor: pointer; }
+.nt-mark-all:disabled { opacity: .45; cursor: not-allowed; }
+.nt-filters { display: grid; grid-template-columns: minmax(200px,2fr) repeat(3,minmax(120px,1fr)); gap: 10px; margin-bottom: 15px; }
+.nt-filters input,.nt-filters select,.nt-create-modal input,.nt-create-modal select,.nt-create-modal textarea { width: 100%; min-width: 0; padding: 0 11px; height: 39px; border: 1px solid var(--border); border-radius: 7px; background: var(--bg); color: var(--text); font: inherit; font-size: 11px; outline: none; }
+.nt-create-modal textarea { height: auto; padding: 11px; resize: vertical; }
+.nt-filters input:focus,.nt-filters select:focus,.nt-create-modal input:focus,.nt-create-modal select:focus,.nt-create-modal textarea:focus { border-color: var(--primary); }
+.nt-list { display: grid; }
+.nt-item { display: flex; align-items: flex-start; gap: 13px; padding: 16px 8px; border-bottom: 1px solid var(--border); border-radius: 6px; }
+.nt-item:last-child { border-bottom: 0; }
+.nt-item.nt-unread { background: var(--soft-purple); }
+.nt-icon { width: 37px; height: 37px; flex: 0 0 auto; display: grid; place-items: center; border-radius: 10px; background: var(--bg); color: var(--primary); font-size: 16px; }
+.nt-icon.critical { color: #dc2626; background: #ef444418; }
+.nt-icon.high { color: #ea580c; background: #f9731618; }
+.nt-icon.medium { color: #ca8a04; background: #eab30818; }
+.nt-icon.low { color: #16a34a; background: #22c55e18; }
+.nt-item-content { min-width: 0; flex: 1; }
+.nt-item-top { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; }
+.nt-item-top h3 { color: var(--heading); font-size: 11px; }
+.nt-item-content > p { color: var(--muted); font-size: 10px; line-height: 1.6; margin: 7px 0; }
+.nt-priority { padding: 4px 7px; border-radius: 15px; font-size: 8px; font-weight: 800; }
+.nt-priority.critical { color: #dc2626; background: #ef444418; }
+.nt-priority.high { color: #c2410c; background: #f9731618; }
+.nt-priority.medium { color: #a16207; background: #eab30818; }
+.nt-priority.low { color: #15803d; background: #22c55e18; }
+.nt-meta { display: flex; flex-wrap: wrap; gap: 12px; color: var(--muted); font-size: 9px; }
+.nt-item-actions { display: flex; align-items: flex-end; flex-direction: column; gap: 7px; }
+.nt-item-actions button { border: 0; background: transparent; color: var(--primary); font-size: 9px; font-weight: 700; cursor: pointer; white-space: nowrap; }
+.nt-unread-dot { color: var(--primary); font-size: 8px; font-weight: 800; }
+.nt-empty { padding: 40px; color: var(--muted); text-align: center; font-size: 11px; }
+.nt-footer { padding-top: 13px; border-top: 1px solid var(--border); color: var(--muted); font-size: 9px; }
+.nt-backdrop { position: fixed; inset: 0; z-index: 30; display: grid; place-items: center; padding: 18px; overflow-y: auto; background: #100b1dcc; }
+.nt-modal { width: min(100%,510px); max-height: calc(100vh - 36px); overflow-y: auto; padding: 23px; border: 1px solid var(--border); border-radius: 13px; background: var(--surface); box-shadow: var(--shadow); }
+.nt-create-modal { width: min(100%,570px); }
+.nt-modal-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 19px; }
+.nt-modal-heading h2 { color: var(--heading); font-size: 18px; margin-top: 7px; }
+.nt-modal-heading > button { border: 0; background: transparent; color: var(--muted); font-size: 19px; cursor: pointer; }
+.nt-modal-message { color: var(--text); font-size: 12px; line-height: 1.7; margin-bottom: 20px; }
+.nt-detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.nt-detail-grid > div { display: grid; gap: 5px; }
+.nt-detail-grid small { color: var(--muted); font-size: 9px; }
+.nt-detail-grid strong { color: var(--heading); font-size: 11px; }
+.nt-modal-actions { display: flex; justify-content: flex-end; gap: 9px; margin-top: 23px; }
+.nt-secondary { padding: 10px 13px; border: 1px solid var(--border); border-radius: 7px; color: var(--text); background: var(--bg); font-size: 10px; font-weight: 700; cursor: pointer; }
+.nt-create-modal label { display: grid; gap: 7px; margin: 13px 0; color: var(--heading); font-size: 10px; font-weight: 700; }
+.nt-form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 13px; }
+.nt-demo-note { padding: 12px 15px; border: 1px dashed var(--border); border-radius: 8px; color: var(--muted); font-size: 10px; line-height: 1.6; }
+@media (max-width: 1000px) { .nt-stats { grid-template-columns: repeat(2,minmax(0,1fr)); } .nt-filters { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 600px) { .nt-header { align-items: flex-start; flex-direction: column; } .nt-header h1 { font-size: 21px; } .nt-stats { gap: 9px; } .nt-stat { padding: 12px; } .nt-stat strong { font-size: 23px; } .nt-filters { grid-template-columns: 1fr; } .nt-panel { padding: 12px; } .nt-item { gap: 8px; } .nt-icon { width: 30px; height: 30px; } .nt-meta { gap: 7px; } .nt-form-grid { grid-template-columns: 1fr; } .nt-modal { padding: 17px; } }

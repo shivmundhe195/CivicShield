@@ -62,3 +62,9 @@ android/local.properties
 *.tmp
 *.bak*.backup_*
 *.before_restore_*
+
+# CivicShield backup and generated files
+**/*.backup_*
+**/*.before_restore_*
+**/target/
+backend/backups/

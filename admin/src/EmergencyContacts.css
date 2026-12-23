@@ -1,0 +1,62 @@
+﻿.ec-page { display: grid; gap: 20px; }
+.ec-header { display: flex; align-items: center; justify-content: space-between; gap: 15px; }
+.ec-header h1 { color: var(--heading); font-size: 26px; margin: 8px 0 5px; letter-spacing: -.8px; }
+.ec-header p { color: var(--muted); font-size: 12px; }
+.ec-demo-badge { padding: 8px 12px; border-radius: 7px; color: #a16207; background: #eab30818; font-size: 9px; font-weight: 800; letter-spacing: 1px; }
+.ec-stats { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 14px; }
+.ec-stat { padding: 17px; border: 1px solid var(--border); border-radius: 11px; background: var(--surface); display: grid; gap: 8px; }
+.ec-stat span { color: var(--muted); font-size: 11px; }
+.ec-stat strong { color: var(--heading); font-size: 27px; }
+.ec-stat small { color: var(--muted); font-size: 10px; }
+.ec-summary { display: flex; flex-wrap: wrap; gap: 25px; padding: 15px 18px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
+.ec-summary > div { display: flex; align-items: center; gap: 11px; }
+.ec-summary-icon { width: 35px; height: 35px; display: grid; place-items: center; border-radius: 9px; color: var(--primary); background: var(--soft-purple); font-size: 17px; }
+.ec-summary strong,.ec-summary small { display: block; }
+.ec-summary strong { color: var(--heading); font-size: 11px; }
+.ec-summary small { color: var(--muted); font-size: 10px; margin-top: 4px; }
+.ec-panel { min-width: 0; padding: 19px; border: 1px solid var(--border); border-radius: 11px; background: var(--surface); }
+.ec-panel-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 17px; }
+.ec-panel-heading h2 { color: var(--heading); font-size: 14px; margin: 0 0 5px; }
+.ec-panel-heading p { color: var(--muted); font-size: 10px; }
+.ec-result-count { color: var(--primary); font-size: 10px; font-weight: 700; }
+.ec-filters { display: grid; grid-template-columns: minmax(200px,2fr) repeat(3,minmax(125px,1fr)); gap: 10px; margin-bottom: 17px; }
+.ec-filters input,.ec-filters select { width: 100%; min-width: 0; height: 39px; padding: 0 11px; border: 1px solid var(--border); border-radius: 7px; background: var(--bg); color: var(--text); font: inherit; font-size: 10px; outline: none; }
+.ec-filters input:focus,.ec-filters select:focus { border-color: var(--primary); }
+.ec-table-wrap { width: 100%; overflow-x: auto; }
+.ec-table { width: 100%; border-collapse: collapse; text-align: left; white-space: nowrap; }
+.ec-table th { padding: 12px 10px; border-bottom: 1px solid var(--border); color: var(--muted); font-size: 9px; letter-spacing: .6px; }
+.ec-table td { padding: 13px 10px; border-bottom: 1px solid var(--border); color: var(--text); font-size: 10px; }
+.ec-table tbody tr:last-child td { border-bottom: 0; }
+.ec-person { display: flex; align-items: center; gap: 9px; }
+.ec-person strong,.ec-person small,.ec-subtext { display: block; }
+.ec-person strong,.ec-table td > strong { color: var(--heading); font-size: 10px; }
+.ec-person small,.ec-subtext { color: var(--muted); font-size: 9px; margin-top: 4px; }
+.ec-avatar { width: 31px; height: 31px; flex: 0 0 auto; display: grid; place-items: center; border-radius: 50%; color: white; background: linear-gradient(135deg,#7047eb,#a78bfa); font-size: 9px; font-weight: 800; }
+.ec-pill { display: inline-flex; align-items: center; padding: 5px 8px; border-radius: 20px; font-size: 9px; font-weight: 700; }
+.ec-pill.verified,.ec-pill.active { color: #15803d; background: #22c55e18; }
+.ec-pill.unverified { color: #b45309; background: #f59e0b18; }
+.ec-pill.inactive { color: var(--muted); background: var(--border); }
+.ec-view-button { border: 0; padding: 7px 10px; border-radius: 6px; color: var(--primary); background: var(--soft-purple); font-size: 9px; font-weight: 700; cursor: pointer; }
+.ec-empty { padding: 35px !important; color: var(--muted) !important; text-align: center; }
+.ec-note { padding: 12px 15px; border: 1px dashed var(--border); border-radius: 8px; color: var(--muted); font-size: 10px; line-height: 1.6; }
+.ec-modal-backdrop { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; padding: 18px; background: #100b1dbb; }
+.ec-modal { width: min(100%,510px); padding: 23px; border: 1px solid var(--border); border-radius: 13px; background: var(--surface); box-shadow: var(--shadow); }
+.ec-modal-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.ec-modal-heading h2 { color: var(--heading); font-size: 18px; margin-top: 7px; }
+.ec-modal-heading > button { border: 0; background: transparent; color: var(--muted); font-size: 19px; cursor: pointer; }
+.ec-modal-person { display: flex; align-items: center; gap: 13px; padding: 19px 0; margin-bottom: 15px; border-bottom: 1px solid var(--border); }
+.ec-avatar.large { width: 45px; height: 45px; font-size: 13px; }
+.ec-modal-person h3 { color: var(--heading); font-size: 14px; }
+.ec-modal-person p { color: var(--muted); font-size: 10px; margin-top: 5px; }
+.ec-detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 17px; }
+.ec-detail-grid > div { display: grid; gap: 5px; }
+.ec-detail-grid small { color: var(--muted); font-size: 9px; }
+.ec-detail-grid strong { color: var(--heading); font-size: 11px; }
+.ec-detail-grid .ec-full { grid-column: 1/-1; }
+.ec-modal-actions { display: flex; justify-content: flex-end; gap: 9px; margin-top: 25px; }
+.ec-secondary-button,.ec-primary-button,.ec-danger-button { padding: 10px 13px; border: 0; border-radius: 7px; font-size: 10px; font-weight: 700; cursor: pointer; }
+.ec-secondary-button { color: var(--text); background: var(--bg); border: 1px solid var(--border); }
+.ec-primary-button { color: white; background: var(--primary); }
+.ec-danger-button { color: #dc2626; background: #ef444418; }
+@media (max-width: 1050px) { .ec-stats { grid-template-columns: repeat(2,minmax(0,1fr)); } .ec-filters { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 600px) { .ec-header { align-items: flex-start; } .ec-header h1 { font-size: 21px; } .ec-stats { gap: 9px; } .ec-stat { padding: 12px; } .ec-stat strong { font-size: 23px; } .ec-filters { grid-template-columns: 1fr; } .ec-summary { gap: 15px; } .ec-panel { padding: 12px; } .ec-modal { padding: 17px; } }
